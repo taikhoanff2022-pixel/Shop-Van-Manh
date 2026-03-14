@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cửa hàng Văn Mạnh</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>🛒 Cửa hàng Văn Mạnh</h1>
+        <div id="cart-summary">
+            Giỏ hàng: <span id="cart-count">0</span> sản phẩm - <span id="cart-total">0 đ</span>
+            <button id="view-cart">Xem giỏ hàng</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="products">
+            <h2>Sản phẩm</h2>
+            <div class="product-grid">
+<div class="product" data-id="1" data-name="Áo thun nam" data-price="250000">
+<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=200&h=200&fit=crop" alt="Áo thun nam" loading="lazy">
+                    <h3>Áo thun nam</h3>
+                    <p class="price">250.000 đ</p>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+               </div>
+<div class="product" data-id="2" data-name="Quần jeans" data-price="450000">
+<img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=200&h=200&fit=crop" alt="Quần jeans" loading="lazy">
+                    <h3>Quần jeans</h3>
+                    <p class="price">450.000 đ</p>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+<div class="product" data-id="3" data-name="Áo khoác" data-price="800000">
+<img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=200&h=200&fit=crop" alt="Áo khoác" loading="lazy">
+                    <h3>Áo khoác</h3>
+                    <p class="price">800.000 đ</p>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+<div class="product" data-id="4" data-name="Váy dạ hội" data-price="1200000">
+<img src="https://images.unsplash.com/photo-1578493161181-7d40a35151db?w=200&h=200&fit=crop" alt="Váy dạ hội" loading="lazy">
+                    <h3>Váy dạ hội</h3>
+                    <p class="price">1.200.000 đ</p>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+                
+                <!-- New products -->
+                <div class="product" data-id="5" data-name="Áo sơ mi" data-price="350000">
+                    <img src="https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=200&h=200&fit=crop" alt="Áo sơ mi" loading="lazy">
+                    <h3>Áo sơ mi</h3>
+                    <p class="price">350.000 đ</p>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+                <div class="product" data-id="6" data-name="Quần short" data-price="180000">
+                    <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=200&h=200&fit=crop" alt="Quần short" loading="lazy">
+                    <h3>Quần short</h3>
+                    <p class="price">180.000 đ</p>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+                <div class="product" data-id="7" data-name="Đầm suông" data-price="650000">
+                    <img src="https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?w=200&h=200&fit=crop" alt="Đầm suông" loading="lazy">
+                    <h3>Đầm suông</h3>
+                    <p class="price">650.000 đ</p>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+                <div class="product" data-id="8" data-name="Áo len" data-price="420000">
+                    <img src="https://images.unsplash.com/photo-1529139570278-91910f16bcee?w=200&h=200&fit=crop" alt="Áo len" loading="lazy">
+                    <h3>Áo len</h3>
+                    <p class="price">420.000 đ</p>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+                
+                <!-- Additional products 9-10 -->
+                <div class="product" data-id="9" data-name="Giày sneaker" data-price="950000">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=200&h=200&fit=crop" alt="Giày sneaker" loading="lazy">
+                    <h3>Giày sneaker</h3>
+                    <p class="price">950.000 đ</p>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+                <div class="product" data-id="10" data-name="Túi xách" data-price="750000">
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=200&h=200&fit=crop" alt="Túi xách" loading="lazy">
+                    <h3>Túi xách</h3>
+                    <p class="price">750.000 đ</p>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+
+                <!-- Sản phẩm nữ mới -->
+                <div class="product" data-id="11" data-name="Áo crop top" data-price="220000">
+                    <img src="https://images.unsplash.com/photo-1597644028902-7f9b04a8bd8a?w=200&h=200&fit=crop" alt="Áo crop top nữ" loading="lazy">
+                    <h3>Áo crop top nữ</h3>
+                    <p class="price">220.000 đ</p>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+                <div class="product" data-id="12" data-name="Chân váy tennis" data-price="380000">
+                    <img src="https://images.unsplash.com/photo-1603902716255-e404ec3e95e6?w=200&h=200&fit=crop" alt="Chân váy tennis nữ" loading="lazy">
+                    <h3>Chân váy tennis nữ</h3>
+                    <p class="price">380.000 đ</p>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+                <div class="product" data-id="13" data-name="Đồ bodysuit" data-price="290000">
+                    <img src="https://images.unsplash.com/photo-1623912021633-0a371d931bc9?w=200&h=200&fit=crop" alt="Đồ bodysuit nữ" loading="lazy">
+                    <h3>Đồ bodysuit nữ</h3>
+                    <p class="price">290.000 đ</p>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+                <div class="product" data-id="14" data-name="Váy maxi" data-price="980000">
+                    <img src="https://images.unsplash.com/photo-1592375747126-433ab152c036?w=200&h=200&fit=crop" alt="Váy maxi nữ" loading="lazy">
+                    <h3>Váy maxi nữ</h3>
+                    <p class="price">980.000 đ</p>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cart Modal -->
+        <div id="cart-modal" class="modal">
+            <div class="modal-content">
+                <span class="close">&amp;times;</span>
+                <h2>Giỏ hàng của bạn</h2>
+                <div id="cart-items"></div>
+                <div class="cart-total">Tổng: <span id="modal-total">0 đ</span></div>
+                <button id="checkout">Mua hàng</button>
+            </div>
+        </div>
+
+        <!-- Checkout Modal -->
+        <div id="checkout-modal" class="modal">
+            <div class="modal-content">
+                <span class="close">&amp;times;</span>
+                <h2>Thanh toán</h2>
+                <form id="checkout-form">
+                    <input type="text" placeholder="Họ tên" required>
+                    <input type="email" placeholder="Email" required>
+                    <input type="tel" placeholder="Số điện thoại" required>
+                    <textarea placeholder="Địa chỉ giao hàng" required></textarea>
+                    <button type="submit">Xác nhận mua hàng</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
